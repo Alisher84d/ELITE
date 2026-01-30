@@ -3,3 +3,59 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+.nav-div{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding-left: 40px;
+}
+
+.nav-div-2>div{
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.nav-div-2{
+    display: flex;
+     gap: 60px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 150px;
+    padding: 10px;
+}
+.nav-div-2>button{
+    width: 226px;
+    height: 40px;
+    background: linear-gradient(to left, #E2AE80, #CC9872);
+    border: none;
+    border-radius: 5px;
+   color: #ffffff;
+}
+
+.small-1{
+color: rgb(178, 173, 173);
+font-size: 12px;
+}
+.header-section{
+width: 95%;
+height: 900px;
+margin-left: 40px;
+background-image: -webkit-image-set('../../assets/Rectangle 580.png');
+background-size: cover;
+opacity: 0.9;
+border-radius: 70px;
+margin-top: 50px;
+}
+.span-1{
+    color: #CC9872;
+}
+.header-section>h1{
+    font-size: 80px;
+    color: #ffffff;
+    text-align: center;
+    padding-top: 40px;
+}

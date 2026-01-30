@@ -1,8 +1,10 @@
 import './elnurbek.css'
 
-export function Elnurbek(){
+  function Elnurbek(){
     return(
         <>
+      
         </>
     )
 }
+export default Elnurbek;

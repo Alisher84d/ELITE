@@ -1,8 +1,10 @@
 import './elite.css'
 
-export function Elite(){
+  function Elite(){
     return(
         <>
         </>
     )
 }
+
+export default Elite;

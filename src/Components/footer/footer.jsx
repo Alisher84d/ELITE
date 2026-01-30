@@ -1,9 +1,10 @@
 import './footer.css'
 
-export function Footer(){
+ function Footer(){
     return(
         <>
         </>
     )
 }
 
+export default Footer;
