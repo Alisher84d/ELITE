@@ -1,0 +1,65 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.div-card{
+    width: 585px;
+    height: 435px;
+    background-image: url('../../src/assets/Rectangle\ 613.png');
+    background-size: cover;
+    color: #fff;
+    padding-left: 50px;
+    padding-top: 350px;
+}
+.div-card>a{
+    color: #CC9872;
+}
+
+.div-card2>a{
+     color: #CC9872;
+}
+
+
+#app {
+  height: 100%;
+}
+
+
+body {
+  background: #fff;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+
+}
+.div-card2{
+        width: 585px;
+    height: 435px;
+    background-image: url('../../src/assets/Rectangle\ 598.png');
+    background-size: cover;
+    color: #fff;
+    padding-left: 50px;
+    border-radius: 50px;
+    padding-top: 350px;
+}
+.swiper-slide {
+  font-size: 18px;
+ margin-top: 100px;
+  flex-direction: row;
+  background: #fff;
+  margin-left: 80px;
+    
+}
+
+
+.swiper-div{
+    display: flex;
+    gap: 100px;
+}

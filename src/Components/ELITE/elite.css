@@ -3,3 +3,226 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+.div-q{
+width: 585px;
+height: 317px;
+background-image: url('../../assets/Rectangle 597.png');
+background-size: cover;
+padding-top: 230px;
+display: flex;
+align-items: center;
+padding-left: 40px;
+gap: 320px;
+color: #fff;
+}
+.div-w{
+width: 278px;
+height: 149px;
+background-image: url('../../assets/Rectangle 600.png');
+background-size: cover;
+padding-top: 70px;
+display: flex;
+align-items: center;
+padding-left: 10px;
+gap: 30px;
+color: #fff;
+}
+.div-e{
+width: 278px;
+height: 149px;
+background-image: url('../../assets/Rectangle 604.png');
+background-size: cover;
+padding-top: 70px;
+display: flex;
+align-items: center;
+padding-left: 10px;
+gap: 30px;
+color: #fff;
+}
+.div-r{
+width: 278px;
+height: 149px;
+background-image: url('../../assets/Rectangle 601.png');
+background-size: cover;
+padding-top: 70px;
+display: flex;
+align-items: center;
+padding-left: 10px;
+gap: 30px;
+color: #fff;
+}
+.div-t{
+width: 278px;
+height: 149px;
+background-image: url('../../assets/Rectangle 605.png');
+background-size: cover;
+padding-top: 70px;
+display: flex;
+align-items: center;
+padding-left: 10px;
+gap: 30px;
+color: #fff;
+}
+
+.div-sec-3-1{
+    width: 650px;
+    display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+}
+.div-q2{
+   width: 585px;
+height: 317px;
+background-image: url('../../assets/Rectangle 598.png');
+background-size: cover;
+padding-top: 230px;
+display: flex;
+align-items: center;
+padding-left: 40px;
+gap: 320px;
+color: #fff; 
+}
+.div-w2{
+    width: 278px;
+height: 149px;
+background-image: url('../../assets/Rectangle 599.png');
+background-size: cover;
+padding-top: 70px;
+display: flex;
+align-items: center;
+padding-left: 10px;
+gap: 30px;
+color: #fff;
+}
+.div-e2{
+      width: 278px;
+height: 149px;
+background-image: url('../../assets/Rectangle 603.png');
+background-size: cover;
+padding-top: 70px;
+display: flex;
+align-items: center;
+padding-left: 10px;
+gap: 30px;
+color: #fff; 
+}
+.div-r2{
+       width: 586px;
+height: 149px;
+background-image: url('../../assets/Rectangle 602.png');
+background-size: cover;
+padding-top: 70px;
+display: flex;
+align-items: center;
+padding-left: 10px;
+gap: 290px;
+color: #fff;
+}
+.div-sec-3-2{
+    width: 650px;
+    display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+}
+
+.section-3{
+    display: flex;
+    margin-left: 70px;
+    gap: 100px;
+    margin-top: 80px;
+}
+
+.section-4{
+    background-image:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),  url("../../assets/Rectangle\ 606.png");
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    padding-left: 100px;
+    color: white;
+
+}
+.section-4>div{
+    color: #fff;
+    filter: brightness(100%);
+}
+.h-w{
+    padding-left: 70px;
+    color: #ACA095;
+}
+
+.form-1>div{
+    display: flex;
+    flex-direction: column;
+}
+.form-1>div>input{
+    width: 250px;
+    height: 54px;
+    padding-left: 50px;
+    border-radius: 8px;
+    border: none;
+}
+
+.input-btn{
+    width: 250px;
+    height: 54px;
+    border-radius: 8px;
+    border: none;
+    color: #fff;
+    background-color: #CC9872;
+    margin-top: 18px;
+}
+.absolute-div-2{
+    position: absolute;
+    margin-left: 900px;
+    margin-top: 450px;
+}
+.absolute-div-2>p{
+    color: #ACA095;
+    font-size: 20px;
+}
+.absolute-div-2>b{
+    font-size: 30px;
+}
+
+.section-4{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    margin-top: 100px;
+}
+
+.sec-4-div-2{
+    display: flex;
+    gap: 30px;
+   
+}
+.sec-4-div-1{
+    margin-top: 100px;
+}
+
+.form-1{
+    display: flex;
+   gap: 20px;
+}
+
+.p-h-2{
+    color: #ACA095;
+}
+
+.sec-div-5-1{
+    display: flex;
+    gap: 200px;
+    margin-top: 100px;
+    margin-left: 200px;
+}
+.sec-div-5-1>button{
+width: 200px;
+height: 50px;
+border: 2px solid #CC9872;
+background-color: #fff;
+display: flex;
+align-items: center;
+padding-left: 30px;
+gap: 20px;
+}
